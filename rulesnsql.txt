@@ -1,0 +1,14 @@
+alert tcp any any -> any any (msg:"PERINGATAN: Percobaan Login Terdeteksi"; content:"P>
+
+alert tcp any any -> any any (msg:"SQL INJECTION Terdeteksi"; content:"' OR '1'='1"; s>
+
+alert tcp any any -> any any (msg:"SERANGAN TERDETEKSI: SQL Injection UNION SELECT"; c>
+
+alert tcp any any -> any any (msg:"XSS: Tag Script Terdeteksi"; content:"<script>"; si>
+
+alert tcp any any -> any any (msg:"CSRF: Menambah Buku via POST"; content:"POST"; cont>
+
+
+' UNION/**/SELECT/**/1,2,3 #
+
+http://192.168.100.39:8000/add_book.php?title=BukuAku&author=Amba&year=2024
